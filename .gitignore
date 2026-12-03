@@ -29,6 +29,9 @@ desktop.ini
 /out/
 *.blend1
 
+# ---- 로컬 전용 문서 (제외된 생성 스크립트·에셋 설명) -------------
+/docs/local-assets.md
+
 # ---- 블록 배치 입력: 템플릿(city_layouts)만 유지 -----------------
 /*_layouts/
 !/city_layouts/
