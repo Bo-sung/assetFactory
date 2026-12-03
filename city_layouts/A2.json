@@ -1,0 +1,5 @@
+[
+  {"kind": "rowhouse", "x": -11.0, "y": -9.3, "face": "S", "floors": 3, "roof": "gable", "scheme": "sage"},
+  {"kind": "rowhouse", "x": 0.0, "y": -8.5, "face": "S", "floors": 2, "roof": "flat", "scheme": "cream"},
+  {"kind": "rowhouse", "x": 10.0, "y": 9.9, "face": "N", "floors": 3, "roof": "flat", "scheme": "gold"}
+]

@@ -1,0 +1,5 @@
+[
+  {"kind": "apartment", "x": -9.0, "y": -10.0, "face": "S", "floors": 3, "roof": "hip", "scheme": "navy"},
+  {"kind": "apartment", "x": 10.0, "y": 2.0, "face": "W", "floors": 4, "roof": "flat", "scheme": "sage"},
+  {"kind": "apartment", "x": -6.0, "y": 10.0, "face": "N", "floors": 4, "roof": "flat", "scheme": "gold"}
+]

@@ -1,0 +1,5 @@
+[
+  {"kind": "police", "x": -4, "y": -4, "face": "N", "floors": 3, "roof": "flat", "scheme": "navy"},
+  {"kind": "service", "x": -13, "y": 9, "face": "N", "floors": 2, "roof": "flat", "scheme": "sage"},
+  {"kind": "garage", "x": -2, "y": 9.5, "face": "N", "floors": 1, "roof": "flat", "scheme": "white"}
+]

@@ -1,0 +1,69 @@
+# ============================================================
+# 3D Asset Factory .gitignore
+#   - 생성 결과물(out/)과 데이터셋(data/)은 추적하지 않는다.
+#   - 루트의 생성 스크립트는 기본 제외(whitelist 방식).
+#     공용 도구와 템플릿으로 남길 스크립트만 아래에서 ! 로 허용한다.
+#     → 새 생성 스크립트를 만들면 자동으로 무시된다.
+# ============================================================
+
+# ---- 환경 / 캐시 ------------------------------------------------
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.log
+
+# ---- 로컬 도구 설정 ---------------------------------------------
+.orca/
+.claude/settings.local.json
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ---- 데이터셋 (download_datasets.ps1 로 재다운로드) --------------
+/data/
+
+# ---- 생성 에셋 --------------------------------------------------
+/out/
+*.blend1
+
+# ---- 블록 배치 입력: 템플릿(city_layouts)만 유지 -----------------
+/*_layouts/
+!/city_layouts/
+
+# ---- 루트 스크립트: 기본 제외 후 허용 목록만 추적 ------------------
+/*.py
+
+# 공용 파이프라인 (검사·최적화·후처리)
+!/asset_postprocess.py
+!/glb_mesh_opt.py
+!/mesh_overlap.py
+!/process_assets.py
+
+# 범용 미리보기 렌더
+!/preview.py
+!/render_views.py
+
+# 데이터셋 도구
+!/verify_datasets.py
+!/inspect_dataset.py
+
+# 템플릿 1: 최소 sand3d 예제 / 단일 소품
+!/demo.py
+!/camping_chair.py
+
+# 템플릿 2: 에셋 키트 (manifest + meshqa 감사)
+!/vehicle_kit.py
+
+# 템플릿 3: 레이아웃 JSON → 도시 파이프라인
+!/city_layout.py
+!/city_facilities.py
+!/lowpoly_city.py
+!/render_lowpoly_city.py
+
+# ---- 테스트: 추적 중인 코드의 테스트만 유지 ------------------------
+/tests/*
+!/tests/test_asset_postprocess.py
+!/tests/test_vehicle_kit.py

@@ -1,0 +1,4 @@
+[
+  {"kind": "cafe", "x": 12.5, "y": -13.5, "face": "N", "floors": 2, "roof": "flat", "scheme": "sage"},
+  {"kind": "toilet", "x": 13, "y": 13.5, "face": "S", "floors": 1, "roof": "flat", "scheme": "white"}
+]

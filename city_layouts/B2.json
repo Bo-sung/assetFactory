@@ -1,0 +1,5 @@
+[
+  {"kind": "hospital", "x": 0, "y": -2, "face": "S", "floors": 4, "roof": "flat", "scheme": "white"},
+  {"kind": "clinic", "x": -12, "y": 12, "face": "N", "floors": 2, "roof": "flat", "scheme": "blue"},
+  {"kind": "pharmacy", "x": -1, "y": 12, "face": "N", "floors": 1, "roof": "flat", "scheme": "cream"}
+]

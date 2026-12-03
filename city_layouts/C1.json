@@ -1,0 +1,5 @@
+[
+  {"kind": "cafe", "x": -7.0, "y": -10.5, "face": "S", "floors": 1, "roof": "flat", "scheme": "navy"},
+  {"kind": "cafe", "x": 9.0, "y": -2.5, "face": "E", "floors": 2, "roof": "hip", "scheme": "cream"},
+  {"kind": "cafe", "x": 3.0, "y": 11.5, "face": "N", "floors": 1, "roof": "hip", "scheme": "gold"}
+]
